@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jugaria</title>
     <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
     <main id="inicio">
         <h1>JUGARIA</h1>
@@ -13,32 +15,28 @@
         <button id="historial">Historial</button>
     </main>
     <main id="registro" hidden>
-        <div class="encabezado-registro">
+        <header class="encabezado-registro">
             <button id="volver" aria-label="Volver al inicio">←</button>
             <h2>Registrar jugadores</h2>
-        </div>
+        </header>
         <p>Escribe los nombres del menor al mayor.</p>
         <div class="agregar-jugador">
-            <input 
-            type="text"
-            id="nombreJugador"
-            placeholder="Nombre del jugador"
-            >
+            <input type="text" id="nombreJugador" placeholder="Nombre del jugador">
             <button id="agregar">+</button>
         </div>
-        <div class="encabezado-jugadores">
+        <header class="encabezado-jugadores">
             <span>Jugadores registrados</span>
             <span id="contadorJugadores">0 jugadores</span>
-        </div>
+        </header>
         <ol id="listaJugadores"></ol>
         <p id="mensajeMinimo">Mínimo 4 jugadores</p>
         <button id="siguienteRegistro" disabled>SIGUIENTE → </button>
     </main>
     <main id="formarEquipos" hidden>
-        <div class="encabezado-formarEquipos">
+        <header class="encabezado-formarEquipos">
             <button id="volverRegistro" aria-label="Volver al Registro">←</button>
             <h2>Formar Equipos</h2>
-        </div>
+        </header>
         <p>¿Cuántos equipos quieres?</p>
         <div class="opciones-equipo">
             <button id="dosEquipos">2 Equipos</button>
@@ -50,74 +48,134 @@
         <button id="siguienteEquipos" disabled>
             SIGUIENTE →
         </button>
-</main>
+    </main>
     </main>
     <main id="personalizarEquipos" hidden>
 
-    <div class="encabezado-personalizar">
-        <button id="volverEquipos" aria-label="Volver a formar equipos">←</button>
-        <h2>Personalizar equipos</h2>
-    </div>
+        <header class="encabezado-personalizar">
+            <button id="volverEquipos" aria-label="Volver a formar equipos">←</button>
+            <h2>Personalizar equipos</h2>
+        </header>
 
-    <p>¡Dale personalidad a tus equipos!</p>
+        <p>¡Dale personalidad a tus equipos!</p>
 
-    <div id="listaPersonalizacion"></div>
+        <div id="listaPersonalizacion"></div>
 
-    <button id="siguientePersonalizar" disabled>
-        SIGUIENTE →
-    </button>
-
-    </main>
-
-<main id="modoJuego" hidden>
-
-    <header class="encabezado-modo">
-        <button id="volverPersonalizar">❮</button>
-        <h2>Elegir Modo de Juego</h2>
-    </header>
-
-    <p>Elige cómo quieres jugar</p>
-
-    <div id="opcionesModo">
-
-            <button class="modo" data-modo="dibujar">
-                <span>✏️</span>
-            DIBUJAR
-            </button>
-
-            <button class="modo" data-modo="hablar">
-                <span>💬</span>
-            HABLAR
-            </button>
-
-            <button class="modo" data-modo="tararear">
-                <span>🎵</span>
-            TARAREAR
-            </button>
-
-            <button class="modo" data-modo="actuar">
-                <span>🎭</span>
-            ACTUAR
-            </button>
-
-            <button class="modo" data-modo="mezcla">
-                <span>🎲</span>
-            MEZCLA
-            </button>
-
-            <button class="modo" data-modo="personalizar">
-                <span>✏️</span>
-            PERSONALIZAR
-            </button>
-
-        </div>
-
-        <button id="siguienteModo" disabled>
-        SIGUIENTE ❯
+        <button id="siguientePersonalizar" disabled>
+            SIGUIENTE →
         </button>
 
     </main>
 
+    <main id="modoJuego" hidden>
+
+        <header class="encabezado-modo">
+            <button id="volverPersonalizar">❮</button>
+            <h2>Elegir Modo de Juego</h2>
+        </header>
+
+        <p>Elige cómo quieres jugar</p>
+
+        <div id="opcionesModo">
+
+            <button class="modo" data-modo="dibujar">
+                <span>✏️</span>
+                DIBUJAR
+                <small>Da pistas con dibujos</small>
+            </button>
+
+            <button class="modo" data-modo="hablar">
+                <span>💬</span>
+                HABLAR
+                <small>Describe sin decir la respuesta</small>
+            </button>
+
+            <button class="modo" data-modo="tararear">
+                <span>🎵</span>
+                TARAREAR
+                <small>Usa melodías sin palabras</small>
+            </button>
+
+            <button class="modo" data-modo="actuar">
+                <span>🎭</span>
+                ACTUAR
+                <small>Da pistas con gestos</small>
+            </button>
+
+            <button class="modo" data-modo="mezcla">
+                <span>🎲</span>
+                MEZCLA
+                <small>Combina todos los modos</small>
+            </button>
+
+            <button class="modo" data-modo="personalizar">
+                <span>✏️</span>
+                PERSONALIZAR
+                <small>Elige tus modos favoritos</small>
+            </button>
+
+        </div>
+
+
+        <div id="opcionesPersonalizadas" hidden>
+
+            <h3>¿Qué modos quieres incluir?</h3>
+
+            <label>
+                <input type="checkbox" value="dibujar">
+                ✏️ Dibujar
+            </label>
+
+            <label>
+                <input type="checkbox" value="hablar">
+                💬 Hablar
+            </label>
+
+            <label>
+                <input type="checkbox" value="tararear">
+                🎵 Tararear
+            </label>
+
+            <label>
+                <input type="checkbox" value="actuar">
+                🎭 Actuar
+            </label>
+
+        </div>
+
+
+        <button id="siguienteModo" disabled>
+            SIGUIENTE ❯
+        </button>
+
+    </main>
+
+    <!-- PANTALLA: RESUMEN DE PARTIDA -->
+    <main id="prepararPartida" hidden>
+
+        <header class="encabezado-modo">
+            <button id="volverModo">❮</button>
+            <h2>Resumen de Partida</h2>
+        </header>
+
+        <p class="instruccion-resumen">
+            Revisa que todo esté correcto antes de comenzar.
+        </p>
+
+        <div id="resumenEquipos"></div>
+
+        <h3 class="titulo-resumen">MODOS DE JUEGO</h3>
+
+        <div id="resumenModo"></div>
+
+        <button id="comenzarPartida">
+            COMENZAR
+        </button>
+
+    </main>
+
+
     <script src="script.js"></script>
 </body>
+
 </html>
